@@ -7,7 +7,7 @@ by ``adk web``, ``adk run``, ``adk eval``, and programmatic runners.
 from __future__ import annotations
 
 from google.adk.agents import LlmAgent
-from google.adk.apps import App, EventsCompactionConfig, ResumabilityConfig
+from google.adk.apps.app import App, EventsCompactionConfig, ResumabilityConfig
 from google.adk.apps.llm_event_summarizer import LlmEventSummarizer
 from google.adk.models import Gemini
 from google.adk.plugins.reflect_retry_tool_plugin import ReflectAndRetryToolPlugin
