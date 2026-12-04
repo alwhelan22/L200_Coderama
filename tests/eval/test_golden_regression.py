@@ -14,8 +14,8 @@ import json
 from pathlib import Path
 from types import SimpleNamespace
 
-from google.genai import types
 import pytest
+from google.genai import types
 
 from clusterguard.memory.runbook_store import PersistentRunbookVectorStore
 from clusterguard.plugins.pii_redactor import PiiRedactor

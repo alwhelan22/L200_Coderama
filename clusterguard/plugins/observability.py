@@ -18,6 +18,7 @@ import sys
 import time
 from typing import Any
 
+import structlog
 from google.adk.agents.base_agent import BaseAgent
 from google.adk.agents.callback_context import CallbackContext
 from google.adk.models.llm_request import LlmRequest
@@ -34,7 +35,6 @@ from opentelemetry.sdk.trace.export import (
     SimpleSpanProcessor,
     SpanExporter,
 )
-import structlog
 
 from clusterguard.config import ClusterGuardSettings
 from clusterguard.memory.async_memory import AsyncMemoryConsolidator

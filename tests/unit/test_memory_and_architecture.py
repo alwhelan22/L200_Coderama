@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from google.adk.agents import ParallelAgent, SequentialAgent
 import pytest
+from google.adk.agents import ParallelAgent, SequentialAgent
 
 from clusterguard.agent import build_app
 from clusterguard.config import ClusterGuardSettings, SecretManagerLoader

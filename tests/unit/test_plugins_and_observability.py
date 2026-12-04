@@ -4,11 +4,11 @@ from __future__ import annotations
 
 from types import SimpleNamespace
 
+import pytest
 from google.genai import types
 from opentelemetry.sdk.trace import TracerProvider
 from opentelemetry.sdk.trace.export import SimpleSpanProcessor
 from opentelemetry.sdk.trace.export.in_memory_span_exporter import InMemorySpanExporter
-import pytest
 
 from clusterguard.plugins.observability import IntentOutcomeObservabilityPlugin
 from clusterguard.plugins.pii_redactor import PiiRedactor

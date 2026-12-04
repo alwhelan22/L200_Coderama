@@ -11,9 +11,9 @@ from __future__ import annotations
 import hashlib
 import json
 import math
-from pathlib import Path
 import re
 import sqlite3
+from pathlib import Path
 from typing import Any
 
 from clusterguard.data.synthetic_fixtures import SYNTHETIC_RUNBOOKS
