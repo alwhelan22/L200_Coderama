@@ -16,7 +16,7 @@ from __future__ import annotations
 import logging
 import sys
 import time
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 import structlog
 from google.adk.agents.base_agent import BaseAgent
@@ -37,8 +37,10 @@ from opentelemetry.sdk.trace.export import (
 )
 
 from clusterguard.config import ClusterGuardSettings
-from clusterguard.memory.async_memory import AsyncMemoryConsolidator
 from clusterguard.plugins.pii_redactor import PiiRedactor
+
+if TYPE_CHECKING:
+    from clusterguard.memory.async_memory import AsyncMemoryConsolidator
 
 
 def _make_pii_scrubbing_processor(redactor: PiiRedactor):
