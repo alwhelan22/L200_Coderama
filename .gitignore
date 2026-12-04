@@ -1,0 +1,41 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Local secrets & environment files (NEVER commit credentials)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*service-account*.json
+credentials.json
+
+# Local persistent state databases
+*.db
+*.sqlite
+*.sqlite3
+.clusterguard_data/
+.adk/
+
+# Terraform local state
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

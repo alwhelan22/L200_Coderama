@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars (gitignored) and populate with your sandbox GCP project ID.
+project_id         = "your-sandbox-gcp-project-id"
+region             = "us-central1"
+service_name       = "clusterguard"
+container_image    = "us-central1-docker.pkg.dev/your-sandbox-gcp-project-id/clusterguard/clusterguard:latest"
+enable_cloud_dlp   = true
+enable_cloud_trace = true
